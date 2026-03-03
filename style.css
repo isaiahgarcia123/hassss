@@ -1,0 +1,36 @@
+*{
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#000;
+}
+
+canvas{
+  display:block;
+}
+
+#ui{
+  position:absolute;
+  top:20px;
+  left:20px;
+  color:#ff66ff;
+  text-shadow:0 0 15px #ff00cc;
+}
+
+#bar{
+  width:300px;
+  height:8px;
+  background:#220022;
+  margin-top:10px;
+}
+
+#progress{
+  width:0%;
+  height:100%;
+  background:#ff00cc;
+  box-shadow:0 0 10px #ff00cc;
+}
